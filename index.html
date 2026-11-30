@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movieflix</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #111111;
+      color: #ffffff;
+    }
+
+    header {
+      background-color: #1a1a1a;
+      padding: 16px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid #2b2b2b;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #e50914;
+      letter-spacing: 1px;
+    }
+
+    .search-box input {
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: 1px solid #333;
+      background-color: #222;
+      color: #fff;
+      width: 220px;
+      max-width: 100%;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+
+    .section-title {
+      font-size: 20px;
+      margin-bottom: 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background-color: #1c1c1c;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #2a2a2a;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .poster {
+      height: 220px;
+      background: linear-gradient(135deg, #2c2c2c, #181818);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #bbbbbb;
+      font-weight: bold;
+      text-align: center;
+      padding: 10px;
+    }
+
+    .card-info {
+      padding: 12px;
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .card-meta {
+      font-size: 13px;
+      color: #aaaaaa;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+      padding: 8px;
+      background-color: #e50914;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background-color: #c40812;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 32px;
+      color: #888888;
+      font-size: 13px;
+      border-top: 1px solid #222;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">MOVIEFLIX</div>
+    <div class="search-box">
+      <input type="text" placeholder="Search titles..." />
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Trending Now</h2>
+
+    <div class="grid">
+      <div class="card">
+        <div class="poster">Poster 1</div>
+        <div class="card-info">
+          <div class="card-title">Title One</div>
+          <div class="card-meta">2026 • Action</div>
+          <a href="#" class="btn">Watch</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="poster">Poster 2</div>
+        <div class="card-info">
+          <div class="card-title">Title Two</div>
+          <div class="card-meta">2026 • Drama</div>
+          <a href="#" class="btn">Watch</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="poster">Poster 3</div>
+        <div class="card-info">
+          <div class="card-title">Title Three</div>
+          <div class="card-meta">2026 • Sci-Fi</div>
+          <a href="#" class="btn">Watch</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="poster">Poster 4</div>
+        <div class="card-info">
+          <div class="card-title">Title Four</div>
+          <div class="card-meta">2026 • Adventure</div>
+          <a href="#" class="btn">Watch</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    Movieflix Demo Page • Built with HTML &amp; CSS
+  </footer>
+
+</body>
+            </html>
+            
